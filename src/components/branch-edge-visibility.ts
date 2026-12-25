@@ -28,6 +28,7 @@ export function observeBranchEdgeVisibility(
     }
   };
   apply();
+  if (collapsed === false) return () => {};
   const observer = new MutationObserver((records) => {
     if (
       records.some(
